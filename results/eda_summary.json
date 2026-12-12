@@ -1,0 +1,366 @@
+{
+ "profile": {
+  "Twitter": {
+   "Số dòng gốc": "162,980",
+   "Thiếu văn bản": "4",
+   "Thiếu nhãn": "7",
+   "Thiếu văn bản hoặc nhãn": "11",
+   "Văn bản chỉ có khoảng trắng": "1",
+   "Trùng nguyên văn": "0",
+   "Trùng ẩn (chỉ khác khoảng trắng)": "2642",
+   "Tổng trùng sau chuẩn hóa khoảng trắng": "2642",
+   "Tiêu cực (-1) %": "21.79",
+   "Trung tính (0) %": "33.88",
+   "Tích cực (1) %": "44.33",
+   "Số từ TB": "20.1",
+   "Số từ trung vị": "18",
+   "Số từ max": "52",
+   "% dòng có ký tự ngoài ASCII": "12.2",
+   "% dòng có 'modi'": "84.2"
+  },
+  "Reddit": {
+   "Số dòng gốc": "37,249",
+   "Thiếu văn bản": "100",
+   "Thiếu nhãn": "0",
+   "Thiếu văn bản hoặc nhãn": "100",
+   "Văn bản chỉ có khoảng trắng": "121",
+   "Trùng nguyên văn": "235",
+   "Trùng ẩn (chỉ khác khoảng trắng)": "186",
+   "Tổng trùng sau chuẩn hóa khoảng trắng": "421",
+   "Tiêu cực (-1) %": "22.35",
+   "Trung tính (0) %": "34.9",
+   "Tích cực (1) %": "42.75",
+   "Số từ TB": "29.5",
+   "Số từ trung vị": "13",
+   "Số từ max": "1307",
+   "% dòng có ký tự ngoài ASCII": "5.3",
+   "% dòng có 'modi'": "9.4"
+  }
+ },
+ "cleaning_log": {
+  "Twitter": {
+   "Dòng gốc": 162980,
+   "− Thiếu văn bản hoặc nhãn": -11,
+   "− Văn bản chỉ có khoảng trắng": -1,
+   "− Trùng lặp (sau chuẩn hóa khoảng trắng)": -2642,
+   "− Rỗng/trùng phát sinh sau clean_text()": -6,
+   "= Còn lại": 160320
+  },
+  "Reddit": {
+   "Dòng gốc": 37249,
+   "− Thiếu văn bản hoặc nhãn": -100,
+   "− Văn bản chỉ có khoảng trắng": -121,
+   "− Trùng lặp (sau chuẩn hóa khoảng trắng)": -421,
+   "− Rỗng/trùng phát sinh sau clean_text()": -4,
+   "= Còn lại": 36603
+  }
+ },
+ "label_dist": [
+  {
+   "label": "0 – không tiêu cực",
+   "Twitter": "125291",
+   "Twitter %": "78.15",
+   "Reddit": "28370",
+   "Reddit %": "77.51"
+  },
+  {
+   "label": "1 – tiêu cực/phản cảm",
+   "Twitter": "35029",
+   "Twitter %": "21.85",
+   "Reddit": "8233",
+   "Reddit %": "22.49"
+  }
+ ],
+ "textblob_agreement": {
+  "Twitter": 99.995,
+  "Reddit": 99.99,
+  "VADER Twitter": 57.404999999999994,
+  "VADER Reddit": 63.735
+ },
+ "keyword_table": [
+  {
+   "từ": "good",
+   "số tweet": 4841,
+   "% tiêu cực": 9.1,
+   "% trung tính": 0.1,
+   "% tích cực": 90.8
+  },
+  {
+   "từ": "great",
+   "số tweet": 3242,
+   "% tiêu cực": 3.1,
+   "% trung tính": 0.5,
+   "% tích cực": 96.4
+  },
+  {
+   "từ": "love",
+   "số tweet": 1657,
+   "% tiêu cực": 10.3,
+   "% trung tính": 1.6,
+   "% tích cực": 88.1
+  },
+  {
+   "từ": "bad",
+   "số tweet": 1212,
+   "% tiêu cực": 73.6,
+   "% trung tính": 0.0,
+   "% tích cực": 26.4
+  },
+  {
+   "từ": "worst",
+   "số tweet": 538,
+   "% tiêu cực": 87.7,
+   "% trung tính": 3.0,
+   "% tích cực": 9.3
+  },
+  {
+   "từ": "hate",
+   "số tweet": 1985,
+   "% tiêu cực": 85.6,
+   "% trung tính": 1.4,
+   "% tích cực": 13.0
+  },
+  {
+   "từ": "corrupt",
+   "số tweet": 1319,
+   "% tiêu cực": 70.1,
+   "% trung tính": 5.1,
+   "% tích cực": 24.9
+  },
+  {
+   "từ": "liar",
+   "số tweet": 323,
+   "% tiêu cực": 31.0,
+   "% trung tính": 31.6,
+   "% tích cực": 37.5
+  }
+ ],
+ "top_neg_logodds": [
+  {
+   "từ": "poor",
+   "z": 53.5
+  },
+  {
+   "từ": "hate",
+   "z": 47.12
+  },
+  {
+   "từ": "fake",
+   "z": 43.96
+  },
+  {
+   "từ": "failed",
+   "z": 37.69
+  },
+  {
+   "từ": "wrong",
+   "z": 36.23
+  },
+  {
+   "từ": "corrupt",
+   "z": 33.38
+  },
+  {
+   "từ": "bad",
+   "z": 32.52
+  },
+  {
+   "từ": "black",
+   "z": 28.12
+  },
+  {
+   "từ": "common",
+   "z": 27.81
+  },
+  {
+   "từ": "failure",
+   "z": 26.34
+  },
+  {
+   "từ": "stupid",
+   "z": 26.29
+  },
+  {
+   "từ": "hard",
+   "z": 25.55
+  },
+  {
+   "từ": "mean",
+   "z": 24.49
+  },
+  {
+   "từ": "few",
+   "z": 23.94
+  },
+  {
+   "từ": "sorry",
+   "z": 23.88
+  },
+  {
+   "từ": "false",
+   "z": 23.52
+  },
+  {
+   "từ": "worst",
+   "z": 23.46
+  },
+  {
+   "từ": "blind",
+   "z": 23.1
+  },
+  {
+   "từ": "jail",
+   "z": 22.49
+  },
+  {
+   "từ": "game",
+   "z": 22.26
+  }
+ ],
+ "sql_entity": [
+  {
+   "chu_the": "jobs",
+   "so_tweet": 1873,
+   "ti_le_tieu_cuc_pct": 32.0
+  },
+  {
+   "chu_the": "farmers",
+   "so_tweet": 1210,
+   "ti_le_tieu_cuc_pct": 31.7
+  },
+  {
+   "chu_the": "kejriwal",
+   "so_tweet": 445,
+   "ti_le_tieu_cuc_pct": 27.4
+  },
+  {
+   "chu_the": "army",
+   "so_tweet": 1300,
+   "ti_le_tieu_cuc_pct": 27.4
+  },
+  {
+   "chu_the": "congress",
+   "so_tweet": 10837,
+   "ti_le_tieu_cuc_pct": 26.5
+  },
+  {
+   "chu_the": "rahul",
+   "so_tweet": 6485,
+   "ti_le_tieu_cuc_pct": 25.6
+  },
+  {
+   "chu_the": "pakistan",
+   "so_tweet": 3916,
+   "ti_le_tieu_cuc_pct": 25.4
+  },
+  {
+   "chu_the": "bjp",
+   "so_tweet": 12349,
+   "ti_le_tieu_cuc_pct": 24.4
+  },
+  {
+   "chu_the": "modi",
+   "so_tweet": 132302,
+   "ti_le_tieu_cuc_pct": 22.3
+  }
+ ],
+ "clusters": [
+  {
+   "cụm": 0,
+   "số tweet": 3393,
+   "%": 9.7,
+   "top từ": "india, satellite, space, not, shot, says, power, only, shoots, people, pakistan, indian"
+  },
+  {
+   "cụm": 1,
+   "số tweet": 2857,
+   "%": 8.2,
+   "top từ": "poor, people, money, rahul, congress, only, scheme, not, country, rich, gandhi, years"
+  },
+  {
+   "cụm": 2,
+   "số tweet": 2309,
+   "%": 6.6,
+   "top từ": "like, not, just, people, dont, looks, india, only, congress, rahul, fake, never"
+  },
+  {
+   "cụm": 3,
+   "số tweet": 3880,
+   "%": 11.1,
+   "top từ": "not, did, only, people, just, does, good, congress, vote, know, able, country"
+  },
+  {
+   "cụm": 4,
+   "số tweet": 16937,
+   "%": 48.4,
+   "top từ": "congress, only, dont, just, fake, against, time, rahul, indian, election, money, years"
+  },
+  {
+   "cụm": 5,
+   "số tweet": 2269,
+   "%": 6.5,
+   "top từ": "bjp, not, congress, party, vote, shah, india, only, election, leaders, rss, people"
+  },
+  {
+   "cụm": 6,
+   "số tweet": 1500,
+   "%": 4.3,
+   "top từ": "hate, people, not, love, just, india, dont, much, muslims, like, only, against"
+  },
+  {
+   "cụm": 7,
+   "số tweet": 1884,
+   "%": 5.4,
+   "top từ": "govt, not, upa, india, congress, years, only, bjp, jobs, money, failed, previous"
+  }
+ ],
+ "stopword_exp": [
+  {
+   "Mô hình": "Giữ nguyên",
+   "Precision": 0.7848,
+   "Recall": 0.8986,
+   "F1": 0.8378,
+   "PR-AUC": 0.8908
+  },
+  {
+   "Mô hình": "Bỏ stopword, giữ phủ định/cường độ",
+   "Precision": 0.7615,
+   "Recall": 0.8518,
+   "F1": 0.8041,
+   "PR-AUC": 0.8598
+  },
+  {
+   "Mô hình": "Bỏ toàn bộ stopword tiếng Anh",
+   "Precision": 0.747,
+   "Recall": 0.8265,
+   "F1": 0.7847,
+   "PR-AUC": 0.831
+  }
+ ],
+ "balance_exp": [
+  {
+   "Mô hình": "Không cân bằng",
+   "Precision": 0.9084,
+   "Recall": 0.655,
+   "F1": 0.7612,
+   "PR-AUC": 0.8925,
+   "Train (s)": 2.4791
+  },
+  {
+   "Mô hình": "class_weight='balanced'",
+   "Precision": 0.7848,
+   "Recall": 0.8986,
+   "F1": 0.8378,
+   "PR-AUC": 0.8908,
+   "Train (s)": 4.0126
+  },
+  {
+   "Mô hình": "RandomUnderSampler (train còn 49,040 dòng)",
+   "Precision": 0.7311,
+   "Recall": 0.8814,
+   "F1": 0.7992,
+   "PR-AUC": 0.8613,
+   "Train (s)": 1.1838
+  }
+ ]
+}

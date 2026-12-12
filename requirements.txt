@@ -1,0 +1,12 @@
+scikit-learn==1.6.1
+numpy==2.4.6
+pandas==2.2.3
+joblib==1.6.0
+textblob==0.19.0
+vaderSentiment
+plotly>=5.20.0
+matplotlib
+wordcloud
+streamlit>=1.40.0
+tensorflow-cpu==2.21.0
+keras==3.15.1

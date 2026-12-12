@@ -1,0 +1,22 @@
+Nguồn,Mô hình,Precision,Recall,F1,ROC-AUC
+tất cả (n=200),TextBlob (nguồn nhãn),0.6452,0.4255,0.5128,0.6239
+tất cả (n=200),VADER (văn bản thô),0.6538,0.5426,0.593,0.6176
+tất cả (n=200),"Logistic Regression (ngưỡng 0,5)",0.5972,0.4574,0.5181,0.6554
+tất cả (n=200),Logistic Regression (ngưỡng F1 val),0.6056,0.4574,0.5212,0.6554
+tất cả (n=200),LinearSVC (tinh chỉnh),0.6056,0.4574,0.5212,0.6424
+tất cả (n=200),BiLSTM,0.6308,0.4362,0.5157,0.6338
+tất cả (n=200),"twitter-roberta (ngưỡng 0,5)",0.8043,0.7872,0.7957,0.8626
+reddit (n=100),TextBlob (nguồn nhãn),0.625,0.5,0.5556,0.5842
+reddit (n=100),VADER (văn bản thô),0.6136,0.54,0.5745,0.5324
+reddit (n=100),"Logistic Regression (ngưỡng 0,5)",0.6,0.54,0.5684,0.5868
+reddit (n=100),Logistic Regression (ngưỡng F1 val),0.6,0.54,0.5684,0.5868
+reddit (n=100),LinearSVC (tinh chỉnh),0.6136,0.54,0.5745,0.5888
+reddit (n=100),BiLSTM,0.6098,0.5,0.5495,0.594
+reddit (n=100),"twitter-roberta (ngưỡng 0,5)",0.7843,0.8,0.7921,0.856
+test (n=100),TextBlob (nguồn nhãn),0.6818,0.3409,0.4545,0.6648
+test (n=100),VADER (văn bản thô),0.7059,0.5455,0.6154,0.6956
+test (n=100),"Logistic Regression (ngưỡng 0,5)",0.5926,0.3636,0.4507,0.7179
+test (n=100),Logistic Regression (ngưỡng F1 val),0.6154,0.3636,0.4571,0.7179
+test (n=100),LinearSVC (tinh chỉnh),0.5926,0.3636,0.4507,0.6944
+test (n=100),BiLSTM,0.6667,0.3636,0.4706,0.6723
+test (n=100),"twitter-roberta (ngưỡng 0,5)",0.8293,0.7727,0.8,0.8677
